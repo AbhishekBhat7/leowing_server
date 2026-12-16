@@ -13,3 +13,4 @@ Signup: POST /api/auth/signup
 Login: POST /api/auth/login
 
 { "email": "abhi@test.com", "password": "123456" }
+  
